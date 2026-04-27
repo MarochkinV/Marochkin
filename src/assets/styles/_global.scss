@@ -1,0 +1,54 @@
+@use 'variables';
+@use 'mixins';
+
+html, body {
+  margin: 0;
+  padding: 0;
+  @include mixins.base-text;
+  //overflow-y: scroll;
+}
+
+.container {
+  max-width: variables.$container-width;
+  margin: 0 auto;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.button {
+  border: none;
+  cursor: pointer;
+  font-family: 'Sora', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: variables.$white-color;
+  letter-spacing: 0.02em;
+  padding: 16px 20px;
+  background: variables.$black-color;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  span {
+    margin-left: 8px;
+  }
+}
+

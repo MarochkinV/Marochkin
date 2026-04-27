@@ -1,0 +1,20 @@
+@use "src/assets/styles/_mixins.scss";
+@use "src/assets/styles/_variables.scss";
+
+.container {
+  .title {
+    @include mixins.title-font;
+    margin-top: 20px;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: underline;
+      color: variables.$red-color;
+
+      span {
+        color: variables.$red-color;
+        text-decoration: none;
+      }
+    }
+  }
+}
